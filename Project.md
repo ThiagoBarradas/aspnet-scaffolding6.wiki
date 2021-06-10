@@ -24,6 +24,9 @@ Main Features:
   - Migrate to utf8json?
 - Worker / PeriodicBatch
   - Add native
+- RabbitMQ
+  - Easy "Consumer"
+  - Easy "Publisher"
 - Cache / RedLock
   - Fixes IDistributedCache excpetion when startup+
 - Rate Limit (from IpRateLimiting)
